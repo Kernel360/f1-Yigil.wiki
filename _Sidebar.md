@@ -10,3 +10,5 @@
 [[👋민우] aws 생성 및 Docker 설치](https://vast-experience-2cb.notion.site/AWS-EC2-Docker-75b0f27ea8d141f395712ad6b244d28d?pvs=4)
 <br>
 [[👋민우] aws s3 생성 및 ec2 연결](https://vast-experience-2cb.notion.site/AWS-S3-EC2-a576e873e0ef4611b3d05427279206bf?pvs=4)
+<br>
+[[👋민우] Docker로 환경 구성하기 (feat. Redis, postgreSQL)](https://vast-experience-2cb.notion.site/Docker-feat-Redis-postgreSQL-a411c837172549e9bb5c77c1256e08c1?pvs=4)
