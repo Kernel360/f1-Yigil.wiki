@@ -7,4 +7,4 @@
 <br>
 [[🪨석희] 전략 패턴으로 확장성있게 소셜 로그인 설계하기](https://stonehee99.vercel.app/yigil-login-with-strategy-pattern)
 <br>
-[[👋민우] aws 생성 및 Docker 설치] (https://vast-experience-2cb.notion.site/AWS-EC2-Docker-75b0f27ea8d141f395712ad6b244d28d?pvs=4)
+[[👋민우] aws 생성 및 Docker 설치](https://vast-experience-2cb.notion.site/AWS-EC2-Docker-75b0f27ea8d141f395712ad6b244d28d?pvs=4)
