@@ -16,3 +16,5 @@
 [[🪨석희] 이벤트 기반으로 파일 업로드 기능 구현하기](https://stonehee99.vercel.app/yigil-upload-file-with-event-driven)
 <br>
 [[🪨석희] 우당탕탕 DB 레플리케이션 적용기](https://stonehee99.vercel.app/yigil-db-replication)
+<br>
+[[⚽️경택] MSW 도입기](https://davidktlee.notion.site/MSW-d7c13fa087a14ddebeb5f2284b76caf9?pvs=4)
