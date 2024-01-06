@@ -18,3 +18,5 @@
 [[🪨석희] 우당탕탕 DB 레플리케이션 적용기](https://stonehee99.vercel.app/yigil-db-replication)
 <br>
 [[⚽️경택] MSW 도입기](https://davidktlee.notion.site/MSW-d7c13fa087a14ddebeb5f2284b76caf9?pvs=4)
+<br>
+[[⚽️경택] 테스트 코드에 MSW 적용하기](https://davidktlee.notion.site/MSW-1323429b4b8a49f9a94f09be36893a4b?pvs=4)
