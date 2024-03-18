@@ -3,9 +3,9 @@
 ## Article
 [[👋민우] 배포 과정과 CI/CD](https://vast-experience-2cb.notion.site/CI-CD-423fef17470549ccaa36fa057e7056ae?pvs=4)
 <br>
-[[🪨석희] 위치 정보 관리를 위한 PostGIS 적용기](https://stonehee99.vercel.app/yigil-postgis-apply)
+[[🪨석희] 위치 정보 관리를 위한 PostGIS 적용기](https://stonehee99.tistory.com/19)
 <br>
-[[🪨석희] 전략 패턴으로 확장성있게 소셜 로그인 설계하기](https://stonehee99.vercel.app/yigil-login-with-strategy-pattern)
+[[🪨석희] 전략 패턴으로 확장성있게 소셜 로그인 설계하기](https://stonehee99.tistory.com/20)
 <br>
 [[👋민우] aws 생성 및 Docker 설치](https://vast-experience-2cb.notion.site/AWS-EC2-Docker-75b0f27ea8d141f395712ad6b244d28d?pvs=4)
 <br>
@@ -13,9 +13,9 @@
 <br>
 [[👋민우] Docker로 환경 구성하기 (feat. Redis, postgreSQL)](https://vast-experience-2cb.notion.site/Docker-feat-Redis-postgreSQL-a411c837172549e9bb5c77c1256e08c1?pvs=4)
 <br>
-[[🪨석희] 이벤트 기반으로 파일 업로드 기능 구현하기](https://stonehee99.vercel.app/yigil-upload-file-with-event-driven)
+[[🪨석희] 이벤트 기반으로 파일 업로드 기능 구현하기](https://stonehee99.tistory.com/21)
 <br>
-[[🪨석희] 우당탕탕 DB 레플리케이션 적용기](https://stonehee99.vercel.app/yigil-db-replication)
+[[🪨석희] 우당탕탕 DB 레플리케이션 적용기](https://stonehee99.tistory.com/23)
 <br>
 [[⚽️경택] MSW 도입기](https://davidktlee.notion.site/MSW-d7c13fa087a14ddebeb5f2284b76caf9?pvs=4)
 <br>
