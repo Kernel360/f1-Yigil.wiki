@@ -22,3 +22,5 @@
 [[⚽️경택] 테스트 코드에 MSW 적용하기](https://davidktlee.notion.site/MSW-1323429b4b8a49f9a94f09be36893a4b?pvs=4)
 <br>
 [[⚽️경택] 리액트 포탈 추가](https://www.notion.so/davidktlee/createProtal-2606d5b47c6a4bf39135b478d39d1eb8?pvs=4)
+<br>
+[[🪨석희] SSE 방식의 실시간 알림 구현하기](https://stonehee99.tistory.com/30)
