@@ -1,4 +1,19 @@
-# 이길어때 🗺️
-![image](https://github.com/stoneHee99/f1-Yigil/assets/101683784/097f51ee-25e3-4a5d-b371-6055f1f3d929)
-### "내가 갔던 여행의 코스들을 공유할 수 있으면 있는 방법은 없을까?"
-**장소 하나에 국한되지 않고 여러 장소들을 하나의 코스로 관리하고 공유할 수 있는 SNS**
+# 이길로그 🗺️
+
+![image1](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/main.png?raw=true)
+
+![image2](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/edit_place.png?raw=true)
+
+![image3](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/edit_course.png?raw=true)
+
+![image4](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/search_course.png?raw=true)
+
+![image5](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/search_map.png?raw=true)
+
+![image6](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/recommend_place.png?raw=true)
+
+![image7](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/mypage.png?raw=true)
+
+![image8](https://github.com/Kernel360/f1-Yigil/blob/develop/assets/mobile.png?raw=true)
+
+### [이길로그 바로가기](https://yigil.co.kr)
