@@ -24,3 +24,5 @@
 [[⚽️경택] 리액트 포탈 추가](https://www.notion.so/davidktlee/createProtal-2606d5b47c6a4bf39135b478d39d1eb8?pvs=4)
 <br>
 [[🪨석희] SSE 방식의 실시간 알림 구현하기](https://stonehee99.tistory.com/30)
+<br>
+[[🪨석희] Redis 캐싱으로 API 성능 개선하기](https://stonehee99.tistory.com/31)
